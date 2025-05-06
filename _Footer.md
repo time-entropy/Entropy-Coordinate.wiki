@@ -1,0 +1,1 @@
+Zou, Z. K. (2025). Space-Time-Entropy Mapping and Mass-Gravity-SU(3)-Higgs Nexus. Zenodo.  https://doi.org/10.5281/zenodo.14788393
